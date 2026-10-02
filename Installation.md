@@ -27,6 +27,9 @@ The installer:
 4. waits for `/healthz` and prints the address.
 
 An existing `.env` is never overwritten; re-run `./install.sh` any time to rebuild and restart.
+Day-to-day commands (scan, logs, backup, discover…) are in the [`jobagent` wrapper](Docker#jobagent-commands).
+
+Prefer not to clone and build? Use the [prebuilt Docker image](Docker#run-the-prebuilt-image).
 
 ## First steps
 

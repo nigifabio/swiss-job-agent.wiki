@@ -32,6 +32,17 @@ or LinkedIn export, suggests target roles and builds the search for you.
 
 Full guide: [docs/installation.md](Installation).
 
+**No clone, prebuilt image** (amd64 + arm64, from `ghcr.io`):
+
+```bash
+mkdir swiss-job-agent && cd swiss-job-agent
+curl -fsSLO https://raw.githubusercontent.com/nigifabio/swiss-job-agent/main/jobagent && chmod +x jobagent
+./jobagent init && ./jobagent up
+```
+
+Day to day, in either setup: `./jobagent scan`, `logs`, `update`, `backup`, `discover`…
+see [docs/docker.md](Docker).
+
 ## What it does
 
 | | |
@@ -52,10 +63,12 @@ Full guide: [docs/installation.md](Installation).
 ## Documentation
 
 - [Installation, upgrade, backup, remote access](Installation)
+- [Docker image and the `jobagent` wrapper](Docker)
 - [User guide](User-guide)
 - [Job sources and the crawler](Sources)
 - [Settings, profile, CVs and letters](Profiles-CVs-and-letters)
 - [Multi-tenant platform](Platform)
+- [Releasing and the Docker image build](Releasing)
 - [Security model](https://github.com/nigifabio/swiss-job-agent/blob/main/SECURITY.md)
 - Every setting: [.env.example](https://github.com/nigifabio/swiss-job-agent/blob/main/.env.example)
 
